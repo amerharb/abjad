@@ -3,21 +3,9 @@
 
 ## [0.20.0] (unreleased)
 <!--
-The Semitic scripts Unicode has and this package lacks, all in this version:
-  · Samaritan — done, with converters to and from Arabic and Hebrew
-  · Mandaic — done, with converters to and from Arabic
-  · Palmyrene — done, with converters to and from Arabic
-  · Hatran — done, with converters to and from Arabic
-  · Old North Arabian — done, with converters to and from Arabic
-  · Elymaic — done, with converters to and from Arabic
-  · Ethiopic — done, with converters to and from Arabic
-
 Pendings, if still open by release time:
-  · doc/converters.png still draws 0.13.0's graph: redraw it from
-    converters.puml, which has the new scripts (PlantUML isn't installed here), then
-    move CONTRIBUTING's "As of version 0.12.0" line to 0.20.0
-  · abjad-client takes abjad-convert from npm (0.13.0-next.0): give it
-    examples of the new scripts once 0.20.0-next.0 is published
+  · abjad-client takes abjad-convert 0.13.0-next.0: give it examples of the new
+    scripts once 0.20.0-next.0 is published
 -->
 ### Added
 - Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
@@ -66,9 +54,13 @@ Pendings, if still open by release time:
   come back as ش ج خ; አ is ا at the start of a word and ء inside one, the wordspace ፡ is
   a space, and the other punctuation and the numbers are dropped
 
+### Changed
+- doc/converters.png is redrawn with every script, one double arrow for each pair of
+  converters, as CONTRIBUTING shows it
+
 ### Fixed
 - README: the Old South Arabian example ended in 𐩡 (lamedh) where the converter gives
-  𐩱 (alef)
+  𐩱 (alef), and Ugaritic was spelled Uguritic
 
 ## [0.13.0] 2026-07-26
 ### Added

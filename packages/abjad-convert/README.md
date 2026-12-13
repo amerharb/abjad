@@ -27,7 +27,7 @@ Current supported alphabets:
 - Samaritan
 - Syriac
 - Tifinagh
-- Uguritic
+- Ugaritic
 
 ## How to use
 npm:
