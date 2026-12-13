@@ -9,11 +9,9 @@ node_modules/
 .LSOverride
 
 /packages/*/coverage/coverage-summary.json
-/packages/*/.next/
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
 
 # Claude Code — keep shared config (settings.json, launch.json, commands, agents),
 # ignore per-developer local settings.

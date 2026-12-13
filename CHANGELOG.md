@@ -1,6 +1,14 @@
 # Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.5.0]  2026-12-13
+### Removed
+- abjad-web package: the converter moved to [khat.info/abjad](https://khat.info/abjad),
+  with the same `?from=&to=&text=` parameters, so this repo holds no React or Next.js
+  any more
+- `@next/eslint-plugin-next` and the `.next` ignore entries, and the IntelliJ and
+  Claude Code run configurations for abjad-web
+
 ## [0.4.0]  2024-01-06
 ### Change
 - change package manager from yarn to npm
