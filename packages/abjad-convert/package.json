@@ -1,6 +1,6 @@
 {
 	"name": "abjad-convert",
-	"version": "0.14.0",
+	"version": "0.20.0",
 	"main": "dist/src/index.js",
 	"types": "dist/src/index.d.ts",
 	"files": [
@@ -30,6 +30,7 @@
 		"imperial-aramaic",
 		"international-phonetic-alphabet",
 		"IPA",
+		"mandaic",
 		"nabataean",
 		"old-south-arabian",
 		"phoenician",

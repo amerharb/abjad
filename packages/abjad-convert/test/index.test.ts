@@ -28,6 +28,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('aː b ʒ')
 				})
 			})
+			describe('to Mandaic', () => {
+				it('convert ا ب ج into ࡀ ࡁ ࡂ', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Mandaic)
+					expect(actual).toEqual('ࡀ ࡁ ࡂ')
+				})
+			})
 			describe('to OldSouthArabian', () => {
 				it('convert ا ب ج into \uD802\uDE71 \uD802\uDE68 \uD802\uDE74', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.OldSouthArabian)
@@ -144,6 +150,20 @@ describe('index.ts', () => {
 				it('convert hanɡuɡ into 한국', () => {
 					const actual = convert('hanɡuɡ', Abjad.IPA, Abjad.Hangul)
 					expect(actual).toEqual('한국')
+				})
+			})
+		})
+		describe('from Mandaic', () => {
+			describe('to Arabic', () => {
+				it('convert ࡀ ࡁ ࡂ into ا ب ج', () => {
+					const actual = convert('ࡀ ࡁ ࡂ', Abjad.Mandaic, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to Syriac', () => {
+				it('convert ࡀ ࡁ ࡂ into ܐ ܒ ܓ', () => {
+					const actual = convert('ࡀ ࡁ ࡂ', Abjad.Mandaic, Abjad.Syriac)
+					expect(actual).toEqual('ܐ ܒ ܓ')
 				})
 			})
 		})

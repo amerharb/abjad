@@ -1,14 +1,23 @@
 # abjad-convert Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
-## [0.14.0] (unreleased)
+## [0.20.0] (unreleased)
 <!--
+The Semitic scripts Unicode has and this package lacks, all in this version:
+  · Samaritan — done, with converters to and from Arabic and Hebrew
+  · Mandaic — done, with converters to and from Arabic
+  · Palmyrene
+  · Hatran
+  · Old North Arabian
+  · Elymaic
+  · Ethiopic — an abugida, so likely through IPA, as Hangul is
+
 Pendings, if still open by release time:
   · doc/converters.png still draws 0.13.0's graph: redraw it from
-    converters.puml, which has Samaritan (PlantUML isn't installed here), then
-    move CONTRIBUTING's "As of version 0.12.0" line to 0.14.0
-  · abjad-client takes abjad-convert from npm (0.13.0-next.0): give it a
-    Samaritan example once 0.14.0-next.0 is published
+    converters.puml, which has the new scripts (PlantUML isn't installed here), then
+    move CONTRIBUTING's "As of version 0.12.0" line to 0.20.0
+  · abjad-client takes abjad-convert from npm (0.13.0-next.0): give it
+    examples of the new scripts once 0.20.0-next.0 is published
 -->
 ### Added
 - Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
@@ -21,6 +30,12 @@ Pendings, if still open by release time:
   since the two share one 22-letter alphabet. Hebrew's final forms ךםןףץ become their
   plain letters, and on the way back כמנפצ take their final form at the end of a word
   of two letters or more; niqqud and Samaritan's vowel signs are dropped
+- Support for Mandaic (U+0840–U+085F), right to left: its 22 letters, the relative
+  particle ࡖ (DUSHENNA), the ligature ࡗ (KAD, "when") and ࡘ (AIN)
+- Converters from Arabic to Mandaic and from Mandaic to Arabic. Mandaic writes its
+  vowels as letters, so ا و ي become ࡀ ࡅ ࡉ; ع and غ become ࡘ AIN, the letter Mandaic
+  borrowed from Arabic ع (ࡏ IN, its Aramaic counterpart, is a vowel), and ࡖ and ࡗ come
+  back as د and كد. The three marks and the punctuation are dropped on the way to Arabic
 
 ## [0.13.0] 2026-07-26
 ### Added

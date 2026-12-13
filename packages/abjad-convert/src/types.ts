@@ -5,6 +5,7 @@ export enum Abjad {
 	Hebrew = 'hebrew',
 	ImperialAramaic = 'imperial-aramaic',
 	IPA = 'ipa',
+	Mandaic = 'mandaic',
 	Nabataean = 'nabataean',
 	OldSouthArabian = 'old-south-arabian',
 	Phoenician = 'phoenician',

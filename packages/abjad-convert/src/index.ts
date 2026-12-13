@@ -6,6 +6,7 @@ import { hanifiRohingya } from './scripts/hanifiRohingya/letters'
 import { hebrew } from './scripts/hebrew/letters'
 import { imperialAramaic } from './scripts/imperialAramaic/letters'
 import { ipa } from './scripts/ipa/letters'
+import { mandaic } from './scripts/mandaic/letters'
 import { nabataean } from './scripts/nabataean/letters'
 import { oldSouthArabian } from './scripts/oldSouthArabian/letters'
 import { phoenician } from './scripts/phoenician/letters'
@@ -39,6 +40,8 @@ export function getLetters(script: Abjad): readonly string[] {
 		return imperialAramaic.letters
 	case Abjad.IPA:
 		return ipa.letters
+	case Abjad.Mandaic:
+		return mandaic.letters
 	case Abjad.Nabataean:
 		return nabataean.letters
 	case Abjad.OldSouthArabian:

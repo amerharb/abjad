@@ -4,6 +4,7 @@ import { ArabicToHanifiRohingyaConverter } from './scripts/arabic/toHanifiRohing
 import { ArabicToHebrewConverter } from './scripts/arabic/toHebrew'
 import { ArabicToImperialAramaicConverter } from './scripts/arabic/toImperialAramaic'
 import { ArabicToIpaConverter } from './scripts/arabic/toIpa'
+import { ArabicToMandaicConverter } from './scripts/arabic/toMandaic'
 import { ArabicToNabataeanConverter } from './scripts/arabic/toNabataean'
 import { ArabicToOldSouthArabianConverter } from './scripts/arabic/toOldSouthArabian'
 import { ArabicToPhoenicianConverter } from './scripts/arabic/toPhoenician'
@@ -20,6 +21,7 @@ import { ImperialAramaicToArabicConverter } from './scripts/imperialAramaic/toAr
 import { IpaToArabicConverter } from './scripts/ipa/toArabic'
 import { IpaToHangulConverter } from './scripts/ipa/toHangul'
 import { IpaToRunicConverter } from './scripts/ipa/toRunic'
+import { MandaicToArabicConverter } from './scripts/mandaic/toArabic'
 import { OldSouthArabicToArabicConverter } from './scripts/oldSouthArabian/toArabic'
 import { PhoenicianToArabicConverter } from './scripts/phoenician/toArabic'
 import { RunicToIpaConverter } from './scripts/runic/toIpa'
@@ -35,6 +37,7 @@ const converters: IConverter[] = [
 	new ArabicToHebrewConverter(),
 	new ArabicToImperialAramaicConverter(),
 	new ArabicToIpaConverter(),
+	new ArabicToMandaicConverter(),
 	new ArabicToNabataeanConverter(),
 	new ArabicToOldSouthArabianConverter(),
 	new ArabicToPhoenicianConverter(),
@@ -51,6 +54,7 @@ const converters: IConverter[] = [
 	new IpaToArabicConverter(),
 	new IpaToHangulConverter(),
 	new IpaToRunicConverter(),
+	new MandaicToArabicConverter(),
 	new NabataeanToArabicConverter(),
 	new OldSouthArabicToArabicConverter(),
 	new PhoenicianToArabicConverter(),
