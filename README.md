@@ -2,6 +2,9 @@
 
 This is a monorepo for the Abjad Convert project.
 
+Try it on [khat.info/abjad](https://khat.info/abjad). The web converter lived here
+as the abjad-web package up to 0.13.0, and moved to khat.info in November 2026.
+
 ## Packages
 ### Abajd Convert
 [![Version](https://img.shields.io/badge/version-0.13.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-convert/version/0.13.0)
@@ -10,13 +13,6 @@ This is a monorepo for the Abjad Convert project.
 ![Github workflow](https://github.com/amerharb/abjad/actions/workflows/lint-test.yaml/badge.svg?branch=abjad-convert/version/0.13.0)
 <br>
 [README](https://github.com/amerharb/abjad/blob/main/packages/abjad-convert/README.md)
-
-<br>
-
-### Abjad Web
-[![Version](https://img.shields.io/badge/version-0.13.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-web/version/0.13.0)
-<br>
-[README](https://github.com/amerharb/abjad/blob/main/packages/abjad-web/README.md)
 
 <br>
 
