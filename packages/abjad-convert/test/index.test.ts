@@ -40,6 +40,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('ࡀ ࡁ ࡂ')
 				})
 			})
+			describe('to OldNorthArabian', () => {
+				it('convert ا ب ج into 𐪑 𐪈 𐪔', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.OldNorthArabian)
+					expect(actual).toEqual('𐪑 𐪈 𐪔')
+				})
+			})
 			describe('to OldSouthArabian', () => {
 				it('convert ا ب ج into \uD802\uDE71 \uD802\uDE68 \uD802\uDE74', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.OldSouthArabian)
@@ -198,6 +204,20 @@ describe('index.ts', () => {
 				it('convert 𐢀 𐢂  into ا ب ج', () => {
 					const actual = convert('𐢀 𐢂 𐢄', Abjad.Nabataean, Abjad.Arabic)
 					expect(actual).toEqual('ا ب ج')
+				})
+			})
+		})
+		describe('from OldNorthArabian', () => {
+			describe('to Arabic', () => {
+				it('convert 𐪑 𐪈 𐪔 into ا ب ج', () => {
+					const actual = convert('𐪑 𐪈 𐪔', Abjad.OldNorthArabian, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to OldSouthArabian', () => {
+				it('convert 𐪃𐪇𐪂𐪈𐪑 𐪆𐪊 into 𐩣𐩧𐩢𐩨𐩱 𐩦𐩪, ES-2 and ES-1 as SHIN and SAT', () => {
+					const actual = convert('𐪃𐪇𐪂𐪈𐪑 𐪆𐪊', Abjad.OldNorthArabian, Abjad.OldSouthArabian)
+					expect(actual).toEqual('𐩣𐩧𐩢𐩨𐩱 𐩦𐩪')
 				})
 			})
 		})

@@ -8,11 +8,12 @@ The Semitic scripts Unicode has and this package lacks, all in this version:
   · Mandaic — done, with converters to and from Arabic
   · Palmyrene — done, with converters to and from Arabic
   · Hatran — done, with converters to and from Arabic
-  · Old North Arabian
+  · Old North Arabian — done, with converters to and from Arabic
   · Elymaic
   · Ethiopic — an abugida, so likely through IPA, as Hangul is
 
 Pendings, if still open by release time:
+  · Old North Arabian's chart, U10A80.pdf, goes into src/scripts/oldNorthArabian/
   · doc/converters.png still draws 0.13.0's graph: redraw it from
     converters.puml, which has the new scripts (PlantUML isn't installed here), then
     move CONTRIBUTING's "As of version 0.12.0" line to 0.20.0
@@ -45,6 +46,16 @@ Pendings, if still open by release time:
   its neighbours, as daleth and resh are one letter, 𐣣 (DALETH-RESH)
 - Converters from Arabic to Hatran and from Hatran to Arabic. د ذ ض and ر all become 𐣣,
   which comes back as د; the numbers are dropped on the way to Arabic
+- Support for Old North Arabian (U+10A80–U+10A9F), right to left: its 29 letters, in
+  their own order, which is Old South Arabian's
+- Converters from Arabic to Old North Arabian and from Old North Arabian to Arabic, letter
+  for letter, since it has every Arabic consonant, ث خ ذ ض ظ غ included. In place of س
+  and ش it has three sibilants: س becomes ES-1 and ش ES-2, and ES-3 comes back as س, as
+  ES-1 does; the numbers are dropped on the way to Arabic
+
+### Fixed
+- README: the Old South Arabian example ended in 𐩡 (lamedh) where the converter gives
+  𐩱 (alef)
 
 ## [0.13.0] 2026-07-26
 ### Added

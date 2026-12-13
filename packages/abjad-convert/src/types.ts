@@ -8,6 +8,7 @@ export enum Abjad {
 	IPA = 'ipa',
 	Mandaic = 'mandaic',
 	Nabataean = 'nabataean',
+	OldNorthArabian = 'old-north-arabian',
 	OldSouthArabian = 'old-south-arabian',
 	Palmyrene = 'palmyrene',
 	Phoenician = 'phoenician',

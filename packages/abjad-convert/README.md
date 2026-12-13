@@ -17,6 +17,7 @@ Current supported alphabets:
 - IPA (International Phonetic Alphabet)
 - Mandaic
 - Nabataean
+- Old North Arabian
 - Old South Arabian
 - Palmyrene
 - Phoenician
@@ -62,8 +63,11 @@ console.log(mandaicWord); // ࡌࡓࡇࡁࡀ
 const nabataeanWord = convert(arabicWord, Abjad.Arabic, Abjad.Nabataean);
 console.log(nabataeanWord); // 𐢓𐢛𐢊𐢃𐢁
 
+const oldNorthArabianWord = convert(arabicWord, Abjad.Arabic, Abjad.OldNorthArabian);
+console.log(oldNorthArabianWord); // 𐪃𐪇𐪂𐪈𐪑
+
 const oldSouthArabianWord = convert(arabicWord, Abjad.Arabic, Abjad.OldSouthArabian);
-console.log(oldSouthArabianWord); // 𐩣𐩧𐩢𐩨𐩡
+console.log(oldSouthArabianWord); // 𐩣𐩧𐩢𐩨𐩱
 
 const palmyreneWord = convert(arabicWord, Abjad.Arabic, Abjad.Palmyrene);
 console.log(palmyreneWord); // 𐡬𐡴𐡧𐡡𐡠
