@@ -15,6 +15,7 @@ import { HangulToIpaConverter } from './scripts/hangul/toIpa'
 import { HanifiRohingyaToArabicConverter } from './scripts/hanifiRohingya/toArabic'
 import { HanifiRohingyaToIpaConverter } from './scripts/hanifiRohingya/toIpa'
 import { HebrewToArabicConverter } from './scripts/hebrew/toArabic'
+import { HebrewToSamaritanConverter } from './scripts/hebrew/toSamaritan'
 import { ImperialAramaicToArabicConverter } from './scripts/imperialAramaic/toArabic'
 import { IpaToArabicConverter } from './scripts/ipa/toArabic'
 import { IpaToHangulConverter } from './scripts/ipa/toHangul'
@@ -23,6 +24,7 @@ import { OldSouthArabicToArabicConverter } from './scripts/oldSouthArabian/toAra
 import { PhoenicianToArabicConverter } from './scripts/phoenician/toArabic'
 import { RunicToIpaConverter } from './scripts/runic/toIpa'
 import { SamaritanToArabicConverter } from './scripts/samaritan/toArabic'
+import { SamaritanToHebrewConverter } from './scripts/samaritan/toHebrew'
 import { SyriacToArabicConverter } from './scripts/syriac/toArabic'
 import { TifinaghToArabicConverter } from './scripts/tifinagh/toArabic'
 import { UgariticToArabicConverter } from './scripts/ugaritic/toArabic'
@@ -44,6 +46,7 @@ const converters: IConverter[] = [
 	new HanifiRohingyaToArabicConverter(),
 	new HanifiRohingyaToIpaConverter(),
 	new HebrewToArabicConverter(),
+	new HebrewToSamaritanConverter(),
 	new ImperialAramaicToArabicConverter(),
 	new IpaToArabicConverter(),
 	new IpaToHangulConverter(),
@@ -53,6 +56,7 @@ const converters: IConverter[] = [
 	new PhoenicianToArabicConverter(),
 	new RunicToIpaConverter(),
 	new SamaritanToArabicConverter(),
+	new SamaritanToHebrewConverter(),
 	new SyriacToArabicConverter(),
 	new TifinaghToArabicConverter(),
 	new UgariticToArabicConverter(),

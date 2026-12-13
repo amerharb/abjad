@@ -93,6 +93,14 @@ describe('index.ts', () => {
 				})
 			})
 		})
+		describe('from Hebrew', () => {
+			describe('to Samaritan', () => {
+				it('convert שלום עולם into ࠔࠋࠅࠌ࠰ࠏࠅࠋࠌ', () => {
+					const actual = convert('שלום עולם', Abjad.Hebrew, Abjad.Samaritan)
+					expect(actual).toEqual('ࠔࠋࠅࠌ࠰ࠏࠅࠋࠌ')
+				})
+			})
+		})
 		describe('from ImperialAramaic', () => {
 			describe('to Arabic', () => {
 				it('convert 𐡀 𐡁 𐡂 into ا ب ج', () => {
@@ -203,9 +211,9 @@ describe('index.ts', () => {
 				})
 			})
 			describe('to Hebrew', () => {
-				it('convert ࠌࠓࠇࠁࠀ into מרחבא', () => {
-					const actual = convert('ࠌࠓࠇࠁࠀ', Abjad.Samaritan, Abjad.Hebrew)
-					expect(actual).toEqual('מרחבא')
+				it('convert ࠔࠋࠅࠌ࠰ࠏࠅࠋࠌ into שלום עולם', () => {
+					const actual = convert('ࠔࠋࠅࠌ࠰ࠏࠅࠋࠌ', Abjad.Samaritan, Abjad.Hebrew)
+					expect(actual).toEqual('שלום עולם')
 				})
 			})
 			describe('to Phoenician', () => {

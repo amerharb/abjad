@@ -13,10 +13,14 @@ Pendings, if still open by release time:
 ### Added
 - Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
   separator ࠰ (SAMARITAN PUNCTUATION NEQUDAA)
-- Converters from Arabic to Samaritan and from Samaritan to Arabic, the script's only
-  direct ones; every other script reaches it through Arabic. A space becomes ࠰, as it
-  becomes 𐤟 in Phoenician, and ࠰ becomes a space again; vowel signs, consonant
-  modifiers and the other punctuation are dropped on the way to Arabic
+- Converters from Arabic to Samaritan and from Samaritan to Arabic; every other script
+  but Hebrew reaches Samaritan through Arabic. A space becomes ࠰, as it becomes 𐤟 in
+  Phoenician, and ࠰ becomes a space again; vowel signs, consonant modifiers and the
+  other punctuation are dropped on the way to Arabic
+- Converters from Hebrew to Samaritan and from Samaritan to Hebrew, letter for letter,
+  since the two share one 22-letter alphabet. Hebrew's final forms ךםןףץ become their
+  plain letters, and on the way back כמנפצ take their final form at the end of a word
+  of two letters or more; niqqud and Samaritan's vowel signs are dropped
 
 ## [0.13.0] 2026-07-26
 ### Added

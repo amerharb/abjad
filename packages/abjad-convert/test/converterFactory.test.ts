@@ -23,5 +23,9 @@ describe('converterFactory', () => {
 			const expectedCount = scriptsCount * (scriptsCount - 1)
 			expect(count).toEqual(expectedCount)
 		})
+		it('prefers the direct converter between Samaritan and Hebrew over the way through Arabic', () => {
+			expect(getConverter(Abjad.Samaritan, Abjad.Hebrew).getConverterPath()).toEqual([Abjad.Samaritan, Abjad.Hebrew])
+			expect(getConverter(Abjad.Hebrew, Abjad.Samaritan).getConverterPath()).toEqual([Abjad.Hebrew, Abjad.Samaritan])
+		})
 	})
 })
