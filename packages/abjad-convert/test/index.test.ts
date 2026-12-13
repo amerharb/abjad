@@ -10,6 +10,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('𐿠 𐿡 𐿢')
 				})
 			})
+			describe('to Ethiopic', () => {
+				it('convert ا ب ج into አ ብ ጅ', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Ethiopic)
+					expect(actual).toEqual('አ ብ ጅ')
+				})
+			})
 			describe('to Hangul', () => {
 				it('convert ا ب ج into 아 브 즈', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Hangul)
@@ -112,6 +118,20 @@ describe('index.ts', () => {
 				it('convert 𐿬𐿳𐿧𐿡𐿠 into 𐡬𐡴𐡧𐡡𐡠', () => {
 					const actual = convert('𐿬𐿳𐿧𐿡𐿠', Abjad.Elymaic, Abjad.Palmyrene)
 					expect(actual).toEqual('𐡬𐡴𐡧𐡡𐡠')
+				})
+			})
+		})
+		describe('from Ethiopic', () => {
+			describe('to Arabic', () => {
+				it('convert ሰላም ዓለም into سلام عالم', () => {
+					const actual = convert('ሰላም ዓለም', Abjad.Ethiopic, Abjad.Arabic)
+					expect(actual).toEqual('سلام عالم')
+				})
+			})
+			describe('to Syriac', () => {
+				it('convert ሰላም into ܣܠܐܡ', () => {
+					const actual = convert('ሰላም', Abjad.Ethiopic, Abjad.Syriac)
+					expect(actual).toEqual('ܣܠܐܡ')
 				})
 			})
 		})

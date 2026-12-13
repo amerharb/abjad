@@ -10,10 +10,9 @@ The Semitic scripts Unicode has and this package lacks, all in this version:
   · Hatran — done, with converters to and from Arabic
   · Old North Arabian — done, with converters to and from Arabic
   · Elymaic — done, with converters to and from Arabic
-  · Ethiopic — an abugida, so likely through IPA, as Hangul is
+  · Ethiopic — done, with converters to and from Arabic
 
 Pendings, if still open by release time:
-  · Old North Arabian's chart, U10A80.pdf, goes into src/scripts/oldNorthArabian/
   · doc/converters.png still draws 0.13.0's graph: redraw it from
     converters.puml, which has the new scripts (PlantUML isn't installed here), then
     move CONTRIBUTING's "As of version 0.12.0" line to 0.20.0
@@ -56,6 +55,16 @@ Pendings, if still open by release time:
   𐿶 (ZAYIN-YODH)
 - Converters from Arabic to Elymaic and from Elymaic to Arabic. 𐿶 comes back as the two
   letters it joins, زي, and زي goes out as two letters
+- Support for Ethiopic (U+1200–U+137F), left to right: its 326 syllables, each a
+  consonant in one of seven vowel orders or its ʷa form, computed from the consonant as
+  Hangul's blocks are (src/scripts/ethiopic/doc.md)
+- Converters from Arabic to Ethiopic and from Ethiopic to Arabic, direct rather than
+  through IPA, so ح ع ق ص ض ط keep their Ge'ez letters ሐ ዐ ቀ ጸ ፀ ጠ. Each order adds its
+  vowel letter on the way to Arabic, ä and ə none (ሰላም -> سلام), and on the way back a
+  consonant takes the order of the ا و ي or haraka after it, or the bare sixth order
+  (مرحبا -> ምርሕባ). ش ج خ become ሸ ጀ ኸ, the letters said so today, and ሠ ሸ, ገ ጀ, ኀ ኸ all
+  come back as ش ج خ; አ is ا at the start of a word and ء inside one, the wordspace ፡ is
+  a space, and the other punctuation and the numbers are dropped
 
 ### Fixed
 - README: the Old South Arabian example ended in 𐩡 (lamedh) where the converter gives

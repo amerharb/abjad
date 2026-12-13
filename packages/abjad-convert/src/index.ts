@@ -2,6 +2,7 @@ import { getConverter } from './converterFactory'
 import { Abjad } from './types'
 import { arabic } from './scripts/arabic/letters'
 import { elymaic } from './scripts/elymaic/letters'
+import { ethiopic } from './scripts/ethiopic/letters'
 import { hangul } from './scripts/hangul/letters'
 import { hanifiRohingya } from './scripts/hanifiRohingya/letters'
 import { hatran } from './scripts/hatran/letters'
@@ -36,6 +37,8 @@ export function getLetters(script: Abjad): readonly string[] {
 		return arabic.letters
 	case Abjad.Elymaic:
 		return elymaic.letters
+	case Abjad.Ethiopic:
+		return ethiopic.letters
 	case Abjad.Hangul:
 		return hangul.letters
 	case Abjad.HanifiRohingya:

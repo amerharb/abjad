@@ -10,6 +10,7 @@
 Current supported alphabets:
 - Arabic
 - Elymaic
+- Ethiopic (Ge'ez)
 - Hangul (the Korean script)
 - Hanifi Rohingya
 - Hatran
@@ -42,6 +43,9 @@ const arabicWord = 'مرحبا';
 
 const elymaicWord = convert(arabicWord, Abjad.Arabic, Abjad.Elymaic);
 console.log(elymaicWord); // 𐿬𐿳𐿧𐿡𐿠
+
+const ethiopicWord = convert(arabicWord, Abjad.Arabic, Abjad.Ethiopic);
+console.log(ethiopicWord); // ምርሕባ
 
 const hangulWord = convert(arabicWord, Abjad.Arabic, Abjad.Hangul);
 console.log(hangulWord); // 므르흐바
