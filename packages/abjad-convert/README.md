@@ -1,26 +1,33 @@
 # Abjad Convert
 
-[![Version](https://img.shields.io/badge/version-0.13.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-convert/version/0.13.0)
+[![Version](https://img.shields.io/badge/version-0.20.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-convert/version/0.20.0)
 [![License: GPLv3](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
-![Coverage](https://raw.githubusercontent.com/amerharb/abjad/abjad-convert/version/0.13.0/packages/abjad-convert/badges/coverage.svg)
-![Github workflow](https://github.com/amerharb/abjad/actions/workflows/lint-test.yaml/badge.svg?branch=abjad-convert/version/0.13.0)
+![Coverage](https://raw.githubusercontent.com/amerharb/abjad/abjad-convert/version/0.20.0/packages/abjad-convert/badges/coverage.svg)
+![Github workflow](https://github.com/amerharb/abjad/actions/workflows/lint-test.yaml/badge.svg?branch=abjad-convert/version/0.20.0)
 
 **abjad-convert** is a package for converting Abjad alphabets phonetically.
 
 Current supported alphabets:
 - Arabic
+- Elymaic
+- Ethiopic (Ge'ez)
 - Hangul (the Korean script)
 - Hanifi Rohingya
+- Hatran
 - Hebrew
 - Imperial Aramaic
 - IPA (International Phonetic Alphabet)
+- Mandaic
 - Nabataean
+- Old North Arabian
 - Old South Arabian
+- Palmyrene
 - Phoenician
 - Runic
+- Samaritan
 - Syriac
 - Tifinagh
-- Uguritic
+- Ugaritic
 
 ## How to use
 npm:
@@ -34,11 +41,20 @@ import { convert, Abjad } from 'abjad-convert';
 
 const arabicWord = 'مرحبا';
 
+const elymaicWord = convert(arabicWord, Abjad.Arabic, Abjad.Elymaic);
+console.log(elymaicWord); // 𐿬𐿳𐿧𐿡𐿠
+
+const ethiopicWord = convert(arabicWord, Abjad.Arabic, Abjad.Ethiopic);
+console.log(ethiopicWord); // ምርሕባ
+
 const hangulWord = convert(arabicWord, Abjad.Arabic, Abjad.Hangul);
 console.log(hangulWord); // 므르흐바
 
 const hanifiRohingyaWord = convert(arabicWord, Abjad.Arabic, Abjad.HanifiRohingya);
 console.log(hanifiRohingyaWord); // 𐴔𐴌𐴇𐴁𐴀
+
+const hatranWord = convert(arabicWord, Abjad.Arabic, Abjad.Hatran);
+console.log(hatranWord); // 𐣬𐣣𐣧𐣡𐣠
 
 const hebrewWord = convert(arabicWord, Abjad.Arabic, Abjad.Hebrew);
 console.log(hebrewWord); // מרחבא
@@ -49,17 +65,29 @@ console.log(imperialAramaicWord); // 𐡌𐡓𐡇𐡁𐡀
 const ipaWord = convert(arabicWord, Abjad.Arabic, Abjad.IPA);
 console.log(ipaWord); // mrħbaː
 
+const mandaicWord = convert(arabicWord, Abjad.Arabic, Abjad.Mandaic);
+console.log(mandaicWord); // ࡌࡓࡇࡁࡀ
+
 const nabataeanWord = convert(arabicWord, Abjad.Arabic, Abjad.Nabataean);
 console.log(nabataeanWord); // 𐢓𐢛𐢊𐢃𐢁
 
+const oldNorthArabianWord = convert(arabicWord, Abjad.Arabic, Abjad.OldNorthArabian);
+console.log(oldNorthArabianWord); // 𐪃𐪇𐪂𐪈𐪑
+
 const oldSouthArabianWord = convert(arabicWord, Abjad.Arabic, Abjad.OldSouthArabian);
-console.log(oldSouthArabianWord); // 𐩣𐩧𐩢𐩨𐩡
+console.log(oldSouthArabianWord); // 𐩣𐩧𐩢𐩨𐩱
+
+const palmyreneWord = convert(arabicWord, Abjad.Arabic, Abjad.Palmyrene);
+console.log(palmyreneWord); // 𐡬𐡴𐡧𐡡𐡠
 
 const phoenicianWord = convert(arabicWord, Abjad.Arabic, Abjad.Phoenician);
 console.log(phoenicianWord); // 𐤌𐤓𐤇𐤁𐤀
 
 const runicWord = convert(arabicWord, Abjad.Arabic, Abjad.Runic);
 console.log(runicWord); // ᛗᚱᚻᛒᚫᚮ
+
+const samaritanWord = convert(arabicWord, Abjad.Arabic, Abjad.Samaritan);
+console.log(samaritanWord); // ࠌࠓࠇࠁࠀ
 
 const syriacWord = convert(arabicWord, Abjad.Arabic, Abjad.Syriac);
 console.log(syriacWord); // ܡܪܚܒܐ

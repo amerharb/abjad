@@ -1,6 +1,62 @@
 # abjad-convert Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.20.0] 2026-12-14
+### Added
+- Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
+  separator ࠰ (SAMARITAN PUNCTUATION NEQUDAA)
+- Converters from Arabic to Samaritan and from Samaritan to Arabic; every other script
+  but Hebrew reaches Samaritan through Arabic. A space becomes ࠰, as it becomes 𐤟 in
+  Phoenician, and ࠰ becomes a space again; vowel signs, consonant modifiers and the
+  other punctuation are dropped on the way to Arabic
+- Converters from Hebrew to Samaritan and from Samaritan to Hebrew, letter for letter,
+  since the two share one 22-letter alphabet. Hebrew's final forms ךםןףץ become their
+  plain letters, and on the way back כמנפצ take their final form at the end of a word
+  of two letters or more; niqqud and Samaritan's vowel signs are dropped
+- Support for Mandaic (U+0840–U+085F), right to left: its 22 letters, the relative
+  particle ࡖ (DUSHENNA), the ligature ࡗ (KAD, "when") and ࡘ (AIN)
+- Converters from Arabic to Mandaic and from Mandaic to Arabic. Mandaic writes its
+  vowels as letters, so ا و ي become ࡀ ࡅ ࡉ; ع and غ become ࡘ AIN, the letter Mandaic
+  borrowed from Arabic ع (ࡏ IN, its Aramaic counterpart, is a vowel), and ࡖ and ࡗ come
+  back as د and كد. The three marks and the punctuation are dropped on the way to Arabic
+- Support for Palmyrene (U+10860–U+1087F), right to left: its 22 letters and the final
+  form of nun, 𐡭
+- Converters from Arabic to Palmyrene and from Palmyrene to Arabic. ن becomes 𐡭 at the
+  end of a word of two letters or more, as Hebrew's finals do, and both nuns come back
+  as ن; the fleurons and the numbers are dropped on the way to Arabic
+- Support for Hatran (U+108E0–U+108FF), right to left: its 21 letters, one fewer than
+  its neighbours, as daleth and resh are one letter, 𐣣 (DALETH-RESH)
+- Converters from Arabic to Hatran and from Hatran to Arabic. د ذ ض and ر all become 𐣣,
+  which comes back as د; the numbers are dropped on the way to Arabic
+- Support for Old North Arabian (U+10A80–U+10A9F), right to left: its 29 letters, in
+  their own order, which is Old South Arabian's
+- Converters from Arabic to Old North Arabian and from Old North Arabian to Arabic, letter
+  for letter, since it has every Arabic consonant, ث خ ذ ض ظ غ included. In place of س
+  and ش it has three sibilants: س becomes ES-1 and ش ES-2, and ES-3 comes back as س, as
+  ES-1 does; the numbers are dropped on the way to Arabic
+- Support for Elymaic (U+10FE0–U+10FFF), right to left: its 22 letters and the ligature
+  𐿶 (ZAYIN-YODH)
+- Converters from Arabic to Elymaic and from Elymaic to Arabic. 𐿶 comes back as the two
+  letters it joins, زي, and زي goes out as two letters
+- Support for Ethiopic (U+1200–U+137F), left to right: its 326 syllables, each a
+  consonant in one of seven vowel orders or its ʷa form, computed from the consonant as
+  Hangul's blocks are (src/scripts/ethiopic/doc.md)
+- Converters from Arabic to Ethiopic and from Ethiopic to Arabic, direct rather than
+  through IPA, so ح ع ق ص ض ط keep their Ge'ez letters ሐ ዐ ቀ ጸ ፀ ጠ. Each order adds its
+  vowel letter on the way to Arabic, ä and ə none (ሰላም -> سلام), and on the way back a
+  consonant takes the order of the ا و ي or haraka after it, or the bare sixth order
+  (مرحبا -> ምርሕባ). ش ج خ become ሸ ጀ ኸ, the letters said so today, and ሠ ሸ, ገ ጀ, ኀ ኸ all
+  come back as ش ج خ; አ is ا at the start of a word and ء inside one, the wordspace ፡ is
+  a space, and the other punctuation and the numbers are dropped
+
+### Changed
+- doc/converters.png is redrawn with every script, one double arrow for each pair of
+  converters, as CONTRIBUTING shows it
+
+### Fixed
+- README: the Old South Arabian example ended in 𐩡 (lamedh) where the converter gives
+  𐩱 (alef), and Ugaritic was spelled Uguritic
+
 ## [0.13.0] 2026-07-26
 ### Added
 - Support for Hangul, the Korean script, including composing letters into syllable blocks
