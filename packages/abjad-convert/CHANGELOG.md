@@ -1,7 +1,7 @@
 # abjad-convert Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
-## [0.20.0] (unreleased)
+## [0.20.0] 2026-12-14
 ### Added
 - Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
   separator ࠰ (SAMARITAN PUNCTUATION NEQUDAA)
