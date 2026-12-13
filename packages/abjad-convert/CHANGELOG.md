@@ -9,7 +9,7 @@ The Semitic scripts Unicode has and this package lacks, all in this version:
   · Palmyrene — done, with converters to and from Arabic
   · Hatran — done, with converters to and from Arabic
   · Old North Arabian — done, with converters to and from Arabic
-  · Elymaic
+  · Elymaic — done, with converters to and from Arabic
   · Ethiopic — an abugida, so likely through IPA, as Hangul is
 
 Pendings, if still open by release time:
@@ -52,6 +52,10 @@ Pendings, if still open by release time:
   for letter, since it has every Arabic consonant, ث خ ذ ض ظ غ included. In place of س
   and ش it has three sibilants: س becomes ES-1 and ش ES-2, and ES-3 comes back as س, as
   ES-1 does; the numbers are dropped on the way to Arabic
+- Support for Elymaic (U+10FE0–U+10FFF), right to left: its 22 letters and the ligature
+  𐿶 (ZAYIN-YODH)
+- Converters from Arabic to Elymaic and from Elymaic to Arabic. 𐿶 comes back as the two
+  letters it joins, زي, and زي goes out as two letters
 
 ### Fixed
 - README: the Old South Arabian example ended in 𐩡 (lamedh) where the converter gives

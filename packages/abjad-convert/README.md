@@ -9,6 +9,7 @@
 
 Current supported alphabets:
 - Arabic
+- Elymaic
 - Hangul (the Korean script)
 - Hanifi Rohingya
 - Hatran
@@ -38,6 +39,9 @@ Type Script:
 import { convert, Abjad } from 'abjad-convert';
 
 const arabicWord = 'مرحبا';
+
+const elymaicWord = convert(arabicWord, Abjad.Arabic, Abjad.Elymaic);
+console.log(elymaicWord); // 𐿬𐿳𐿧𐿡𐿠
 
 const hangulWord = convert(arabicWord, Abjad.Arabic, Abjad.Hangul);
 console.log(hangulWord); // 므르흐바

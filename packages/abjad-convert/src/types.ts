@@ -1,5 +1,6 @@
 export enum Abjad {
 	Arabic = 'arabic',
+	Elymaic = 'elymaic',
 	Hangul = 'hangul',
 	HanifiRohingya = 'hanifi-rohingya',
 	Hatran = 'hatran',

@@ -4,6 +4,12 @@ import { describe, expect, it } from '@jest/globals'
 describe('index.ts', () => {
 	describe('convert()', () => {
 		describe('from Arabic', () => {
+			describe('to Elymaic', () => {
+				it('convert ا ب ج into 𐿠 𐿡 𐿢', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Elymaic)
+					expect(actual).toEqual('𐿠 𐿡 𐿢')
+				})
+			})
 			describe('to Hangul', () => {
 				it('convert ا ب ج into 아 브 즈', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Hangul)
@@ -92,6 +98,20 @@ describe('index.ts', () => {
 				it('convert ا ب ج into 𐎀 𐎁 𐎂', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Ugaritic)
 					expect(actual).toEqual('𐎀 𐎁 𐎂')
+				})
+			})
+		})
+		describe('from Elymaic', () => {
+			describe('to Arabic', () => {
+				it('convert 𐿠 𐿡 𐿢 into ا ب ج', () => {
+					const actual = convert('𐿠 𐿡 𐿢', Abjad.Elymaic, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to Palmyrene', () => {
+				it('convert 𐿬𐿳𐿧𐿡𐿠 into 𐡬𐡴𐡧𐡡𐡠', () => {
+					const actual = convert('𐿬𐿳𐿧𐿡𐿠', Abjad.Elymaic, Abjad.Palmyrene)
+					expect(actual).toEqual('𐡬𐡴𐡧𐡡𐡠')
 				})
 			})
 		})

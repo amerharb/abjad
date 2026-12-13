@@ -1,5 +1,6 @@
 import { Abjad } from './types'
 import { IConverter } from './IConverter'
+import { ArabicToElymaicConverter } from './scripts/arabic/toElymaic'
 import { ArabicToHanifiRohingyaConverter } from './scripts/arabic/toHanifiRohingys'
 import { ArabicToHatranConverter } from './scripts/arabic/toHatran'
 import { ArabicToHebrewConverter } from './scripts/arabic/toHebrew'
@@ -15,6 +16,7 @@ import { ArabicToSamaritanConverter } from './scripts/arabic/toSamaritan'
 import { ArabicToSyriacConverter } from './scripts/arabic/toSyriac'
 import { ArabicToTifinaghConverter } from './scripts/arabic/toTifinagh'
 import { ArabicToUgariticConverter } from './scripts/arabic/toUgaritic'
+import { ElymaicToArabicConverter } from './scripts/elymaic/toArabic'
 import { HangulToIpaConverter } from './scripts/hangul/toIpa'
 import { HanifiRohingyaToArabicConverter } from './scripts/hanifiRohingya/toArabic'
 import { HanifiRohingyaToIpaConverter } from './scripts/hanifiRohingya/toIpa'
@@ -39,6 +41,7 @@ import { UgariticToArabicConverter } from './scripts/ugaritic/toArabic'
 import { NabataeanToArabicConverter } from './scripts/nabataean/toArabic'
 
 const converters: IConverter[] = [
+	new ArabicToElymaicConverter(),
 	new ArabicToHanifiRohingyaConverter(),
 	new ArabicToHatranConverter(),
 	new ArabicToHebrewConverter(),
@@ -54,6 +57,7 @@ const converters: IConverter[] = [
 	new ArabicToSyriacConverter(),
 	new ArabicToTifinaghConverter(),
 	new ArabicToUgariticConverter(),
+	new ElymaicToArabicConverter(),
 	new HangulToIpaConverter(),
 	new HanifiRohingyaToArabicConverter(),
 	new HanifiRohingyaToIpaConverter(),
