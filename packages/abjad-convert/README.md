@@ -11,6 +11,7 @@ Current supported alphabets:
 - Arabic
 - Hangul (the Korean script)
 - Hanifi Rohingya
+- Hatran
 - Hebrew
 - Imperial Aramaic
 - IPA (International Phonetic Alphabet)
@@ -42,6 +43,9 @@ console.log(hangulWord); // 므르흐바
 
 const hanifiRohingyaWord = convert(arabicWord, Abjad.Arabic, Abjad.HanifiRohingya);
 console.log(hanifiRohingyaWord); // 𐴔𐴌𐴇𐴁𐴀
+
+const hatranWord = convert(arabicWord, Abjad.Arabic, Abjad.Hatran);
+console.log(hatranWord); // 𐣬𐣣𐣧𐣡𐣠
 
 const hebrewWord = convert(arabicWord, Abjad.Arabic, Abjad.Hebrew);
 console.log(hebrewWord); // מרחבא

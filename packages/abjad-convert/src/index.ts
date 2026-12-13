@@ -3,6 +3,7 @@ import { Abjad } from './types'
 import { arabic } from './scripts/arabic/letters'
 import { hangul } from './scripts/hangul/letters'
 import { hanifiRohingya } from './scripts/hanifiRohingya/letters'
+import { hatran } from './scripts/hatran/letters'
 import { hebrew } from './scripts/hebrew/letters'
 import { imperialAramaic } from './scripts/imperialAramaic/letters'
 import { ipa } from './scripts/ipa/letters'
@@ -35,6 +36,8 @@ export function getLetters(script: Abjad): readonly string[] {
 		return hangul.letters
 	case Abjad.HanifiRohingya:
 		return hanifiRohingya.letters
+	case Abjad.Hatran:
+		return hatran.letters
 	case Abjad.Hebrew:
 		return hebrew.letters
 	case Abjad.ImperialAramaic:

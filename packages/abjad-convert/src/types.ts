@@ -2,6 +2,7 @@ export enum Abjad {
 	Arabic = 'arabic',
 	Hangul = 'hangul',
 	HanifiRohingya = 'hanifi-rohingya',
+	Hatran = 'hatran',
 	Hebrew = 'hebrew',
 	ImperialAramaic = 'imperial-aramaic',
 	IPA = 'ipa',

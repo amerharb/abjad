@@ -16,6 +16,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('𐴀 𐴁 𐴅')
 				})
 			})
+			describe('to Hatran', () => {
+				it('convert ا ب ج into 𐣠 𐣡 𐣢', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Hatran)
+					expect(actual).toEqual('𐣠 𐣡 𐣢')
+				})
+			})
 			describe('to ImperialAramaic', () => {
 				it('convert ا ب ج into 𐡀 𐡁 𐡂', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.ImperialAramaic)
@@ -102,6 +108,20 @@ describe('index.ts', () => {
 				it('convert 𐴀 𐴁 𐴅 into ا ب ج', () => {
 					const actual = convert('𐴀 𐴁 𐴅', Abjad.HanifiRohingya, Abjad.Arabic)
 					expect(actual).toEqual('ا ب ج')
+				})
+			})
+		})
+		describe('from Hatran', () => {
+			describe('to Arabic', () => {
+				it('convert 𐣠 𐣡 𐣢 into ا ب ج', () => {
+					const actual = convert('𐣠 𐣡 𐣢', Abjad.Hatran, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to Palmyrene', () => {
+				it('convert 𐣬𐣣𐣧𐣡𐣠 into 𐡬𐡣𐡧𐡡𐡠, with 𐣣 as daleth', () => {
+					const actual = convert('𐣬𐣣𐣧𐣡𐣠', Abjad.Hatran, Abjad.Palmyrene)
+					expect(actual).toEqual('𐡬𐡣𐡧𐡡𐡠')
 				})
 			})
 		})

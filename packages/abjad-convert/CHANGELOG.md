@@ -7,7 +7,7 @@ The Semitic scripts Unicode has and this package lacks, all in this version:
   · Samaritan — done, with converters to and from Arabic and Hebrew
   · Mandaic — done, with converters to and from Arabic
   · Palmyrene — done, with converters to and from Arabic
-  · Hatran
+  · Hatran — done, with converters to and from Arabic
   · Old North Arabian
   · Elymaic
   · Ethiopic — an abugida, so likely through IPA, as Hangul is
@@ -41,6 +41,10 @@ Pendings, if still open by release time:
 - Converters from Arabic to Palmyrene and from Palmyrene to Arabic. ن becomes 𐡭 at the
   end of a word of two letters or more, as Hebrew's finals do, and both nuns come back
   as ن; the fleurons and the numbers are dropped on the way to Arabic
+- Support for Hatran (U+108E0–U+108FF), right to left: its 21 letters, one fewer than
+  its neighbours, as daleth and resh are one letter, 𐣣 (DALETH-RESH)
+- Converters from Arabic to Hatran and from Hatran to Arabic. د ذ ض and ر all become 𐣣,
+  which comes back as د; the numbers are dropped on the way to Arabic
 
 ## [0.13.0] 2026-07-26
 ### Added
