@@ -1,9 +1,9 @@
 # Abjad Convert
 
-[![Version](https://img.shields.io/badge/version-0.13.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-convert/version/0.13.0)
+[![Version](https://img.shields.io/badge/version-0.14.0-blue.svg)](https://github.com/amerharb/abjad/tree/abjad-convert/version/0.14.0)
 [![License: GPLv3](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
-![Coverage](https://raw.githubusercontent.com/amerharb/abjad/abjad-convert/version/0.13.0/packages/abjad-convert/badges/coverage.svg)
-![Github workflow](https://github.com/amerharb/abjad/actions/workflows/lint-test.yaml/badge.svg?branch=abjad-convert/version/0.13.0)
+![Coverage](https://raw.githubusercontent.com/amerharb/abjad/abjad-convert/version/0.14.0/packages/abjad-convert/badges/coverage.svg)
+![Github workflow](https://github.com/amerharb/abjad/actions/workflows/lint-test.yaml/badge.svg?branch=abjad-convert/version/0.14.0)
 
 **abjad-convert** is a package for converting Abjad alphabets phonetically.
 
@@ -18,6 +18,7 @@ Current supported alphabets:
 - Old South Arabian
 - Phoenician
 - Runic
+- Samaritan
 - Syriac
 - Tifinagh
 - Uguritic
@@ -60,6 +61,9 @@ console.log(phoenicianWord); // 𐤌𐤓𐤇𐤁𐤀
 
 const runicWord = convert(arabicWord, Abjad.Arabic, Abjad.Runic);
 console.log(runicWord); // ᛗᚱᚻᛒᚫᚮ
+
+const samaritanWord = convert(arabicWord, Abjad.Arabic, Abjad.Samaritan);
+console.log(samaritanWord); // ࠌࠓࠇࠁࠀ
 
 const syriacWord = convert(arabicWord, Abjad.Arabic, Abjad.Syriac);
 console.log(syriacWord); // ܡܪܚܒܐ

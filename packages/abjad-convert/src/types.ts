@@ -9,6 +9,7 @@ export enum Abjad {
 	OldSouthArabian = 'old-south-arabian',
 	Phoenician = 'phoenician',
 	Runic = 'runic',
+	Samaritan = 'samaritan',
 	Syriac = 'syriac',
 	Tifinagh = 'tifinagh',
 	Ugaritic = 'ugaritic',

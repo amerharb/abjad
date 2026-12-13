@@ -46,6 +46,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('ᛗᚱᚻᛒᚫᚮ')
 				})
 			})
+			describe('to Samaritan', () => {
+				it('convert ا ب ج into ࠀ࠰ࠁ࠰ࠂ', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Samaritan)
+					expect(actual).toEqual('ࠀ࠰ࠁ࠰ࠂ')
+				})
+			})
 			describe('to Syriac', () => {
 				it('convert ا ب ج into ܐ ܒ ܓ', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Syriac)
@@ -186,6 +192,26 @@ describe('index.ts', () => {
 				it('convert ᚱ ᚷ ᛈ ᛏ ᛒ ᛗ into r g p t b m', () => {
 					const actual = convert('ᚱ ᚷ ᛈ ᛏ ᛒ ᛗ', Abjad.Runic, Abjad.IPA)
 					expect(actual).toEqual('r g p t b m')
+				})
+			})
+		})
+		describe('from Samaritan', () => {
+			describe('to Arabic', () => {
+				it('convert ࠀ࠰ࠁ࠰ࠂ into ا ب ج', () => {
+					const actual = convert('ࠀ࠰ࠁ࠰ࠂ', Abjad.Samaritan, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to Hebrew', () => {
+				it('convert ࠌࠓࠇࠁࠀ into מרחבא', () => {
+					const actual = convert('ࠌࠓࠇࠁࠀ', Abjad.Samaritan, Abjad.Hebrew)
+					expect(actual).toEqual('מרחבא')
+				})
+			})
+			describe('to Phoenician', () => {
+				it('convert ࠀ࠰ࠁ࠰ࠂ into 𐤀𐤟𐤁𐤟𐤂', () => {
+					const actual = convert('ࠀ࠰ࠁ࠰ࠂ', Abjad.Samaritan, Abjad.Phoenician)
+					expect(actual).toEqual('𐤀𐤟𐤁𐤟𐤂')
 				})
 			})
 		})

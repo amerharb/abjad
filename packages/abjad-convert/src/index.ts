@@ -10,6 +10,7 @@ import { nabataean } from './scripts/nabataean/letters'
 import { oldSouthArabian } from './scripts/oldSouthArabian/letters'
 import { phoenician } from './scripts/phoenician/letters'
 import { runic } from './scripts/runic/letters'
+import { samaritan } from './scripts/samaritan/letters'
 import { syriac } from './scripts/syriac/letters'
 import { tifinagh } from './scripts/tifinagh/letters'
 import { ugaritic } from './scripts/ugaritic/letters'
@@ -46,6 +47,8 @@ export function getLetters(script: Abjad): readonly string[] {
 		return phoenician.letters
 	case Abjad.Runic:
 		return runic.letters
+	case Abjad.Samaritan:
+		return samaritan.letters
 	case Abjad.Syriac:
 		return syriac.letters
 	case Abjad.Tifinagh:

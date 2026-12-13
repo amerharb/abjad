@@ -1,6 +1,23 @@
 # abjad-convert Changelog
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
+## [0.14.0] (unreleased)
+<!--
+Pendings, if still open by release time:
+  · doc/converters.png still draws 0.13.0's graph: redraw it from
+    converters.puml, which has Samaritan (PlantUML isn't installed here), then
+    move CONTRIBUTING's "As of version 0.12.0" line to 0.14.0
+  · abjad-client takes abjad-convert from npm (0.13.0-next.0): give it a
+    Samaritan example once 0.14.0-next.0 is published
+-->
+### Added
+- Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
+  separator ࠰ (SAMARITAN PUNCTUATION NEQUDAA)
+- Converters from Arabic to Samaritan and from Samaritan to Arabic, the script's only
+  direct ones; every other script reaches it through Arabic. A space becomes ࠰, as it
+  becomes 𐤟 in Phoenician, and ࠰ becomes a space again; vowel signs, consonant
+  modifiers and the other punctuation are dropped on the way to Arabic
+
 ## [0.13.0] 2026-07-26
 ### Added
 - Support for Hangul, the Korean script, including composing letters into syllable blocks
