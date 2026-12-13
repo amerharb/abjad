@@ -9,6 +9,7 @@ import { ipa } from './scripts/ipa/letters'
 import { mandaic } from './scripts/mandaic/letters'
 import { nabataean } from './scripts/nabataean/letters'
 import { oldSouthArabian } from './scripts/oldSouthArabian/letters'
+import { palmyrene } from './scripts/palmyrene/letters'
 import { phoenician } from './scripts/phoenician/letters'
 import { runic } from './scripts/runic/letters'
 import { samaritan } from './scripts/samaritan/letters'
@@ -46,6 +47,8 @@ export function getLetters(script: Abjad): readonly string[] {
 		return nabataean.letters
 	case Abjad.OldSouthArabian:
 		return oldSouthArabian.letters
+	case Abjad.Palmyrene:
+		return palmyrene.letters
 	case Abjad.Phoenician:
 		return phoenician.letters
 	case Abjad.Runic:

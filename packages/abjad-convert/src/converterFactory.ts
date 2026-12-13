@@ -7,6 +7,7 @@ import { ArabicToIpaConverter } from './scripts/arabic/toIpa'
 import { ArabicToMandaicConverter } from './scripts/arabic/toMandaic'
 import { ArabicToNabataeanConverter } from './scripts/arabic/toNabataean'
 import { ArabicToOldSouthArabianConverter } from './scripts/arabic/toOldSouthArabian'
+import { ArabicToPalmyreneConverter } from './scripts/arabic/toPalmyrene'
 import { ArabicToPhoenicianConverter } from './scripts/arabic/toPhoenician'
 import { ArabicToSamaritanConverter } from './scripts/arabic/toSamaritan'
 import { ArabicToSyriacConverter } from './scripts/arabic/toSyriac'
@@ -23,6 +24,7 @@ import { IpaToHangulConverter } from './scripts/ipa/toHangul'
 import { IpaToRunicConverter } from './scripts/ipa/toRunic'
 import { MandaicToArabicConverter } from './scripts/mandaic/toArabic'
 import { OldSouthArabicToArabicConverter } from './scripts/oldSouthArabian/toArabic'
+import { PalmyreneToArabicConverter } from './scripts/palmyrene/toArabic'
 import { PhoenicianToArabicConverter } from './scripts/phoenician/toArabic'
 import { RunicToIpaConverter } from './scripts/runic/toIpa'
 import { SamaritanToArabicConverter } from './scripts/samaritan/toArabic'
@@ -40,6 +42,7 @@ const converters: IConverter[] = [
 	new ArabicToMandaicConverter(),
 	new ArabicToNabataeanConverter(),
 	new ArabicToOldSouthArabianConverter(),
+	new ArabicToPalmyreneConverter(),
 	new ArabicToPhoenicianConverter(),
 	new ArabicToSamaritanConverter(),
 	new ArabicToSyriacConverter(),
@@ -57,6 +60,7 @@ const converters: IConverter[] = [
 	new MandaicToArabicConverter(),
 	new NabataeanToArabicConverter(),
 	new OldSouthArabicToArabicConverter(),
+	new PalmyreneToArabicConverter(),
 	new PhoenicianToArabicConverter(),
 	new RunicToIpaConverter(),
 	new SamaritanToArabicConverter(),

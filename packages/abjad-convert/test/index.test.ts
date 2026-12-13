@@ -40,6 +40,12 @@ describe('index.ts', () => {
 					expect(actual).toEqual('\uD802\uDE71 \uD802\uDE68 \uD802\uDE74')
 				})
 			})
+			describe('to Palmyrene', () => {
+				it('convert ا ب ج into 𐡠 𐡡 𐡢', () => {
+					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Palmyrene)
+					expect(actual).toEqual('𐡠 𐡡 𐡢')
+				})
+			})
 			describe('to Phoenician', () => {
 				it('convert ا ب ج into 𐤀𐤟𐤁𐤟𐤂', () => {
 					const actual = convert('ا ب ج', Abjad.Arabic, Abjad.Phoenician)
@@ -180,6 +186,20 @@ describe('index.ts', () => {
 				it('convert \uD802\uDE71 \uD802\uDE68 \uD802\uDE74 into ا ب ج', () => {
 					const actual = convert('\uD802\uDE71 \uD802\uDE68 \uD802\uDE74', Abjad.OldSouthArabian, Abjad.Arabic)
 					expect(actual).toEqual('ا ب ج')
+				})
+			})
+		})
+		describe('from Palmyrene', () => {
+			describe('to Arabic', () => {
+				it('convert 𐡠 𐡡 𐡢 into ا ب ج', () => {
+					const actual = convert('𐡠 𐡡 𐡢', Abjad.Palmyrene, Abjad.Arabic)
+					expect(actual).toEqual('ا ب ج')
+				})
+			})
+			describe('to Nabataean', () => {
+				it('convert 𐡬𐡴𐡧𐡡𐡠 into 𐢓𐢛𐢊𐢃𐢁', () => {
+					const actual = convert('𐡬𐡴𐡧𐡡𐡠', Abjad.Palmyrene, Abjad.Nabataean)
+					expect(actual).toEqual('𐢓𐢛𐢊𐢃𐢁')
 				})
 			})
 		})

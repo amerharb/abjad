@@ -6,7 +6,7 @@
 The Semitic scripts Unicode has and this package lacks, all in this version:
   · Samaritan — done, with converters to and from Arabic and Hebrew
   · Mandaic — done, with converters to and from Arabic
-  · Palmyrene
+  · Palmyrene — done, with converters to and from Arabic
   · Hatran
   · Old North Arabian
   · Elymaic
@@ -36,6 +36,11 @@ Pendings, if still open by release time:
   vowels as letters, so ا و ي become ࡀ ࡅ ࡉ; ع and غ become ࡘ AIN, the letter Mandaic
   borrowed from Arabic ع (ࡏ IN, its Aramaic counterpart, is a vowel), and ࡖ and ࡗ come
   back as د and كد. The three marks and the punctuation are dropped on the way to Arabic
+- Support for Palmyrene (U+10860–U+1087F), right to left: its 22 letters and the final
+  form of nun, 𐡭
+- Converters from Arabic to Palmyrene and from Palmyrene to Arabic. ن becomes 𐡭 at the
+  end of a word of two letters or more, as Hebrew's finals do, and both nuns come back
+  as ن; the fleurons and the numbers are dropped on the way to Arabic
 
 ## [0.13.0] 2026-07-26
 ### Added

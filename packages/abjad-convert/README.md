@@ -17,6 +17,7 @@ Current supported alphabets:
 - Mandaic
 - Nabataean
 - Old South Arabian
+- Palmyrene
 - Phoenician
 - Runic
 - Samaritan
@@ -59,6 +60,9 @@ console.log(nabataeanWord); // 𐢓𐢛𐢊𐢃𐢁
 
 const oldSouthArabianWord = convert(arabicWord, Abjad.Arabic, Abjad.OldSouthArabian);
 console.log(oldSouthArabianWord); // 𐩣𐩧𐩢𐩨𐩡
+
+const palmyreneWord = convert(arabicWord, Abjad.Arabic, Abjad.Palmyrene);
+console.log(palmyreneWord); // 𐡬𐡴𐡧𐡡𐡠
 
 const phoenicianWord = convert(arabicWord, Abjad.Arabic, Abjad.Phoenician);
 console.log(phoenicianWord); // 𐤌𐤓𐤇𐤁𐤀
