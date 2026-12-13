@@ -2,11 +2,6 @@
 <!-- https://keepachangelog.com/en/1.0.0/ -->
 
 ## [0.20.0] (unreleased)
-<!--
-Pendings, if still open by release time:
-  · abjad-client takes abjad-convert 0.13.0-next.0: give it examples of the new
-    scripts once 0.20.0-next.0 is published
--->
 ### Added
 - Support for Samaritan (U+0800–U+083F), right to left: its 22 letters and the word
   separator ࠰ (SAMARITAN PUNCTUATION NEQUDAA)
